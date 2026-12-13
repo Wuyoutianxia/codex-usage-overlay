@@ -1,0 +1,21 @@
+Codex Usage Overlay | Windows x64
+
+请先完整解压，保留 _internal 文件夹，再双击 CodexUsageOverlay.exe。
+将 Codex 切到前台。若已运行源码版或旧版本，请先从浮窗菜单退出。
+浮窗只读取本机数据，无需 API Key。Credits 为估算值。
+
+可选监听：双击 Watch.cmd。监听器会在 Codex 进入前台时启动浮窗。
+登录自启：按 Win+R 输入 shell:startup，把 Watch.cmd 的快捷方式放进去。
+取消自启：删除该快捷方式，注销并重新登录。请勿同时启用源码版监听器。
+
+Extract the entire folder before launching CodexUsageOverlay.exe.
+Keep _internal beside the executable. Watch.cmd enables optional background monitoring.
+UI language: Simplified Chinese. Unsigned community build.
+https://github.com/Wuyoutianxia/codex-usage-overlay
+
+Third-party components retain their own licenses. See licenses/.
+Qt 6.12.1, PySide6 Essentials and Shiboken6 6.12.1 are dynamically loaded,
+unmodified, and distributed under LGPL v3. You may replace these libraries
+and reverse engineer for debugging modifications. Corresponding source:
+https://download.qt.io/archive/qt/6.12/6.12.1/single/
+https://download.qt.io/archive/qtforpython/pyside6/PySide6-6.12.1-src/

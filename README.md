@@ -17,7 +17,15 @@
 
 上图使用演示数据。缓存命中率 95.2% 表示输入中有 40,000 / 42,000 Token 命中缓存。缓存成本为 0.4 Cr，占本轮 2 Cr 的 20%。**命中率和费用占比是两个指标。**
 
-## 快速开始
+## Windows x64 便携版
+
+[下载最新版 ZIP](https://github.com/Wuyoutianxia/codex-usage-overlay/releases/latest/download/CodexUsageOverlay-Windows-x64.zip) · [发布说明与 SHA-256](https://github.com/Wuyoutianxia/codex-usage-overlay/releases/latest)
+
+完整解压后双击 **CodexUsageOverlay.exe**，保留同目录的 `_internal` 文件夹。无需安装 Python。当前版本未签名。若已运行源码版，请先从浮窗菜单退出。
+
+需要跟随 Codex 自动启动时，双击 **Watch.cmd**。要随 Windows 登录启动，按 Win+R 输入 `shell:startup`，放入 Watch.cmd 的快捷方式。删除快捷方式并重新登录即可停用。源码版和便携版监听器只选一个。
+
+## 从源码运行
 
 需要 Windows 桌面环境、已能正常对话的 Codex 桌面客户端和 64 位 Python 3.14。界面语言为简体中文。可[下载 ZIP](https://github.com/Wuyoutianxia/codex-usage-overlay/archive/refs/heads/main.zip) 并解压，在项目目录打开 PowerShell，或先用 Git 克隆。
 

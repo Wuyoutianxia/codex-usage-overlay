@@ -12,6 +12,8 @@ Use synthetic fixtures only. Never attach personal logs, SQLite databases, crede
 
 ## 本地检查
 
+构建 Windows x64 便携包时，在项目虚拟环境安装 PyInstaller 6.22.3 后运行 `.\build.ps1`。脚本会联网获取许可证文本，生成 dist 目录下的 ZIP 与 SHA-256 文件。
+
 按 [README](README.md) 安装依赖，在 Windows 桌面环境运行。界面用例可能短暂弹窗。
 
 ```powershell

@@ -6,6 +6,10 @@ A local Windows overlay for the Codex desktop app. See estimated Credits for the
 
 ![Compact overlay](compact.png)
 
+## Windows x64 portable build
+
+[Download ZIP](https://github.com/Wuyoutianxia/codex-usage-overlay/releases/latest/download/CodexUsageOverlay-Windows-x64.zip). Extract the entire folder and launch CodexUsageOverlay.exe. Keep _internal beside it. No Python installation required. This build is unsigned. Watch.cmd starts the optional background watcher.
+
 ## Run from source
 
 With 64-bit Python 3.14 and Codex desktop installed, open PowerShell in the extracted repository.
