@@ -1,0 +1,7 @@
+{"type":"event_msg","payload":{"type":"task_started","turn_id":"A"}}
+{"type":"token_usage_record","payload":{"thread_id":"demo01","turn_id":"A","turn_token_usage":{"input_tokens":50,"cached_input_tokens":20,"output_tokens":5,"total_tokens":55}}}
+{"type":"event_msg","payload":{"type":"task_complete","turn_id":"A"}}
+{"type":"event_msg","payload":{"type":"task_started","turn_id":"B"}}
+{"type":"token_usage_record","payload":{"thread_id":"demo01","turn_id":"A","turn_token_usage":{"input_tokens":492272,"cached_input_tokens":489856,"output_tokens":1525,"total_tokens":493797,"reasoning_output_tokens":30}}}
+{"type":"event_msg","payload":{"type":"token_count","rate_limits":{"primary":{"window_minutes":300,"used_percent":45,"resets_at":1700000000},"secondary":{"window_minutes":10080,"used_percent":30,"resets_at":1700000001}}}}
+{"type":"event_msg","payload":{"type":"turn_aborted","turn_id":"B"}}

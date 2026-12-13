@@ -1,0 +1,24 @@
+__pycache__/
+.venv/
+*.log
+*.sqlite*
+*.jsonl
+!tests/fixtures/demo.jsonl
+.env*
+.codex/
+.idea/
+.vscode/
+build/
+dist/
+*.pyc
+# Local workspace notes and retired prototype
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/HANDOFF.md
+/WORKFLOW.md
+/CONTEXT.md
+/PITFALLS.md
+/ARCHITECTURE.md
+/TESTS.md
+/widget.py
